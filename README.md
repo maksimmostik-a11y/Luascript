@@ -1,0 +1,2 @@
+# Luascript
+Cheat menu mode
